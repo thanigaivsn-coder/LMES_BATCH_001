@@ -1,0 +1,26 @@
+Data Science:
+   Process of understanding the
+   data's insights,
+   data's patterns,
+   data's forecast,
+   data's prediction
+   data's understanding
+
+Machine Learning:
+   1. Structured Data Handling
+      1.1 CSV * 1.2 Excel 1.3 JSON 1.4 DB
+      1.1.1 Supervised Learning (Input - Output /
+                               Feature - Target /
+                               Independent Data - Dependent Data/
+                               x - y)
+          a. Linear Regression
+          b. Logistic Regression
+      1.1.2 UnSupervised Learning (only input / only feature)
+
+Deep Learning:
+  1. Un-Structured and Structured
+     1.1 CSV 1.2 Excel 1.3 JSON 1.4 DB
+     1.5 Images 1.6 Audios 1.7 Videos
+LLM & NLP: (Natural Language Process - Large Language Model)
+  1. Sequential Data
+    1. CHATgpt 2. Claude 3. Gemini

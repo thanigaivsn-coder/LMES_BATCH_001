@@ -1,0 +1,26 @@
+Model Choosing Criteria:
+
+1. Target: Regression/Classification
+   1.1 Regression ---> Continuous Data (Numeric)
+   1.2 Classification ---> Categorical Data
+      1.2.1 Binary Classifier - Logistic Regression
+      1.2.2 Multi Classifier - Other Classifier
+2. Input:
+    1.1 Linear / Non-Linear
+    1.2 Parametric / Non-Parametric
+       Parametric: only with the assumption of column and its relationship
+       Non-Parametric: carries both Column + Rows
+    1.3 Dataset Size
+       1.3.1 Large
+       1.3.2 Medium
+       1.3.3 Small
+    1.4 Dimension (Feature or Input)
+
+
+Curse of Dimensions
+          1.4.1 Feature Extraction
+              a. PCA - Principle Component Analysis (UnSupervised)
+              b. LDA - Linear Discrimination Analysis (Supervised)
+              c. ICA - Important Component Analysis (Supervised)
+          1.4.2 Feature Selection
+

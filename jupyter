@@ -1,0 +1,10 @@
+installation:
+
+pip install jupyter (Windows)
+pip3 install jupyter (MAc)
+
+Opening a jupyter:
+
+jupyter-notebook
+
+Note: When u hit this commands, it will automatically opens a browser

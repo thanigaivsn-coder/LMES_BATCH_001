@@ -1,0 +1,78 @@
+1. Dataset
+
+   1.1 reading csv file:
+
+      a. csv without header
+
+         df = pd.read_csv("houseprice.csv", header = None)
+         df.columns = ["cola","colb","colc"]
+
+      b. csv with header
+          df = pd.read_csv("houseprice.csv")
+
+      c. csv with different seperator
+          df = pd.read_csv("houseprice.csv", sep = ";")
+
+      d. csv with datetime
+          df = pd.read_csv("houseprice.csv", date_parser = "datetime")
+
+2. Data Processing
+
+     2.1 Null Values
+         df = pd.read_csv("houseprice.csv")
+         2.1.1 Dropping row with pandas
+            df.dropna(inplace = True) #subjective
+         2.1.2 Filling row (imputing) with pandas
+            Numeric:
+            df[col] = df[col].fillna(1000)
+            df[col] = df[col].fillna(df[col].mean())
+            df[col] = df[col].ffill()
+            df[col] = df[col].bfill()
+            Non-Numeric:
+            df[col] = df[col].fillna("hello")
+            df[col] = df[col].ffill()
+            df[col] = df[col].bfill()
+            df[col] = df[col].fillna(df[col].mode()[0])
+         2.1.3 Filling with imputing using sklearn
+
+            from sklearn.impute import SimpleImputer
+
+            obj = SimpleImputer() #mean is the default
+            df["color"] = obj.fit_transform(df[["color"]])
+            print(df['color'])
+
+            obj = SimpleImputer(strategy="most_frequent") #mean is the default
+            df["color"] = obj.fit_transform(df[["color"]])
+            print(df['color'])
+
+            obj = SimpleImputer(strategy="constant",fill_value=1000) #mean is the default
+            df["color"] = obj.fit_transform(df[["color"]])
+            print(df['color'])
+
+     2.2 Conversion of Categorical Data into Numerical Data
+        Category:
+        Nominal:
+             ["CSK","RCB","RR"]
+        Ordinal:
+              ["Good", "Very Good", "Fair"]
+              ["Diploma","Degree","Master","Doctorate"]
+
+        2.2.1 Conversion with pandas with map and get_dummies()
+
+        df = pd.read_csv("diamonds.csv")
+        category = {"Good":3,"Very Good":5,"Fair":1}
+        df["cut"] = df["cut"].map(category).astype(int)
+
+        2.2.2 Conversion using Sklearn
+
+        from sklearn.preprocessing import LabelEncoder
+        from sklearn.preprocessing import OrdinalEncoder
+        from sklearn.preprocessing import OneHotEncoder
+
+        obj = LabelEncoder()
+        df['cut'] = obj.fit_transform(df[['cut']]
+
+        obj = OrdinalEncoder()
+        df['cut'] = obj.fit_transform(df[['cut']]
+
+
